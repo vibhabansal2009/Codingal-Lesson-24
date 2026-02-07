@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Arrays In JavaScript</title>
+</head>
+
+<body>
+
+    <h1 id="result"></h1>
+    <h1 id="result2"></h1>
+    <h1 id="result3"></h1>
+    <h1 id="result4"></h1>
+    <h1 id="result5"></h1>
+    <h1 id="result6"></h1>
+    <h1 id="result7"></h1>
+
+    <script>
+       var colors = ["Pink", "Blue", "Green", "Orange", "Red", "Purple"]
+
+       document.getElementById("result").innerHTML = colors[5]
+       document.getElementById("result2").innerHTML = colors.length
+
+       colors.push("Crimson")
+       document.getElementById("result3").innerHTML = colors
+
+       colors.pop()
+        document.getElementById("result4").innerHTML = colors
+
+       colors.shift()
+        document.getElementById("result5").innerHTML = colors
+
+        colors.unshift("Yellow")
+            document.getElementById("result6").innerHTML = colors
+
+            colors.splice(2,2, "Teal")
+                document.getElementById("result7").innerHTML = colors
+
+        </script>
+</body>
+
+</html>
